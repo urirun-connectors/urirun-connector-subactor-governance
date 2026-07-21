@@ -1,0 +1,19 @@
+{
+  "id": "subactor-governance",
+  "name": "Subactor Governance Processes",
+  "status": "stable",
+  "category": "Governance",
+  "summary": "Fail-closed simulation validation and bounded audit receipts.",
+  "description": "Pure local handlers for autonomous planning evidence. The connector has no credential, network or filesystem access.",
+  "provenance": "official",
+  "publisher": {"name": "Subactor"},
+  "language": "python",
+  "uriSchemes": ["audit", "simulation"],
+  "adapterKinds": ["local-function"],
+  "routes": [
+    "audit://remediation/command/append",
+    "audit://remediation/doctor/query/report",
+    "simulation://remediation/command/run",
+    "simulation://remediation/doctor/query/report"
+  ]
+}

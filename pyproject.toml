@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "urirun-connector-subactor-governance"
+version = "0.1.0"
+description = "Fail-closed simulation and audit receipts for Subactor governance processes"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+dependencies = ["urirun>=0.4.14"]
+
+[project.entry-points."urirun.bindings"]
+subactor-governance = "urirun_connector_subactor_governance.core:bindings"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["urirun_connector_subactor_governance*"]
+
+[tool.setuptools.package-data]
+urirun_connector_subactor_governance = ["connector.manifest.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
