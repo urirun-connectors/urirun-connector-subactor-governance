@@ -1,0 +1,62 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:8d4a5292c00fe57d86f197df142d6c29dba9e56079c01b41dfbd3ef21de3ca10",
+      "effects": [
+        "write"
+      ],
+      "id": "audit://remediation/command/append",
+      "scheme": "audit",
+      "source_id": "SUBACTOR_GOVERNANCE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_governance/connector.manifest.json",
+      "uri": "audit://remediation/command/append"
+    },
+    {
+      "content_sha256": "sha256:8d4a5292c00fe57d86f197df142d6c29dba9e56079c01b41dfbd3ef21de3ca10",
+      "effects": [
+        "read"
+      ],
+      "id": "audit://remediation/doctor/query/report",
+      "scheme": "audit",
+      "source_id": "SUBACTOR_GOVERNANCE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_governance/connector.manifest.json",
+      "uri": "audit://remediation/doctor/query/report"
+    },
+    {
+      "content_sha256": "sha256:8d4a5292c00fe57d86f197df142d6c29dba9e56079c01b41dfbd3ef21de3ca10",
+      "effects": [
+        "write"
+      ],
+      "id": "simulation://remediation/command/run",
+      "scheme": "simulation",
+      "source_id": "SUBACTOR_GOVERNANCE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_governance/connector.manifest.json",
+      "uri": "simulation://remediation/command/run"
+    },
+    {
+      "content_sha256": "sha256:8d4a5292c00fe57d86f197df142d6c29dba9e56079c01b41dfbd3ef21de3ca10",
+      "effects": [
+        "read"
+      ],
+      "id": "simulation://remediation/doctor/query/report",
+      "scheme": "simulation",
+      "source_id": "SUBACTOR_GOVERNANCE_ROUTES",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_subactor_governance/connector.manifest.json",
+      "uri": "simulation://remediation/doctor/query/report"
+    }
+  ],
+  "entry_count": 4,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "SUBACTOR_GOVERNANCE_ROUTES_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_subactor_governance/connector.registry.policy",
+  "spec_sha256": "sha256:fd313fb0252dfcd29d81c844a440fbd36f5b129a85a499e8b24545ee703bb642",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}

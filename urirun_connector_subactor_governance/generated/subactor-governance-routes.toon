@@ -1,0 +1,6 @@
+# wellmanifest.registry/toon@1 projection=SUBACTOR_GOVERNANCE_ROUTES_V1 schema=wellmanifest.registry/connectors/v1
+entries[4]{id,uri,source_kind,effects}:
+  audit://remediation/command/append,audit://remediation/command/append,connector,write
+  audit://remediation/doctor/query/report,audit://remediation/doctor/query/report,connector,read
+  simulation://remediation/command/run,simulation://remediation/command/run,connector,write
+  simulation://remediation/doctor/query/report,simulation://remediation/doctor/query/report,connector,read
